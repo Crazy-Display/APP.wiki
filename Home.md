@@ -1,2 +1,5 @@
 # **CrazyDisplay APP** 
 
+## **Introducció**
+
+
