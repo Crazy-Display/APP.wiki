@@ -1,7 +1,8 @@
 # **CrazyDisplay APP** 
 
 ## **Introducció**
-### CrazyDisplay es una aplicación que te permite controlar dispositivos a través de una red. Para usarla, primero debes ingresar la dirección IP del dispositivo que quieres controlar. Una vez que hayas ingresado la dirección IP, la aplicación establecerá una conexión y te permitirá controlar las funciones remotas del dispositivo.
+### 
+CrazyDisplay es una aplicación que te permite controlar dispositivos a través de una red. Para usarla, primero debes ingresar la dirección IP del dispositivo que quieres controlar. Una vez que hayas ingresado la dirección IP, la aplicación establecerá una conexión y te permitirá controlar las funciones remotas del dispositivo.
 En nuestro caso utilizamos un Display
 
 
