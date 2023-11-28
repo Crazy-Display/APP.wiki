@@ -15,6 +15,7 @@ Una vez validado para que el servidor nos de permisos para utilizar sus funcione
 
 
 
+![storiboard](https://github.com/Crazy-Display/APP/assets/97431370/b0f5961b-c6bc-4bdb-af80-3b1da73fa600)
 
 
 
